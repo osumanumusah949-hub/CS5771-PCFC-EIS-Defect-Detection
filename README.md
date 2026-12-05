@@ -140,7 +140,7 @@ Therefore, the results should be interpreted as a pilot investigation rather tha
 
 \## 8. Reproducibility
 
-* Google colab Notebook containing the analysis and model implementation.
+* Google colab notebook containing the analysis and model implementation.
 * MLflow experiment tracking records.
 * Model outputs and evaluation results.
 * EDA figures.
@@ -184,7 +184,7 @@ The GPU availability was not verified in the recorded runtime.
 
 
 
-\##10. Running the Project
+\## 10. Running the Project
 
 
 
